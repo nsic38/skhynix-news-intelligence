@@ -1,5 +1,186 @@
 [
   {
+    "id": "f3fe03a582ca",
+    "title": "[Tech Note] ‘로봇의 실시간 판단을 완성하다‘, 피지컬 AI 시대의 메모리",
+    "url": "https://news.skhynix.co.kr/tech-note-series-ep4-8",
+    "published": "2026-12-10",
+    "date_source": "page",
+    "source": "SK hynix Newsroom",
+    "tags": [
+      "MEDIA",
+      "AI 메모리",
+      "DDR5",
+      "HBM",
+      "LPDDR",
+      "낸드플래시",
+      "엣지",
+      "피지컬 AI"
+    ],
+    "created_at": "2026-12-11T07:55:07+09:00",
+    "content_source": "article-image-ocr",
+    "repair_version": 13,
+    "analysis_engine": "ollama-qwen3-4b-korean-newsroom-v1",
+    "analysis_status": "complete",
+    "main_point": "▲ 모델 파일과 학습 데이터, 운용 기록을 저장하는 데 사용되는 321단 QLC 낸드 SKhynix H25T4QM88G X824 522T MS9FR108ZH1 'Tech Note '로봇의 실시간 판단을 완성하다', 피지컬 AI 시대의 메모리 SK hynix SK hynix DIGITAL SHOVEL MINIPOD DDC Amphion WE BUY RETIRED GPUs AI Ecosystem AI의 완성, 피지컬 AI와 메모리 SK hynix LPDDR5X",
+    "key_points": [
+      "▲ 모델 파일과 학습 데이터, 운용 기록을 저장하는 데 사용되는 321단 QLC 낸드 SKhynix H25T4QM88G X824 522T MS9FR108ZH1 'Tech Note '로봇의 실시간 판단을 완성하다', 피지컬 AI 시대의 메모리 SK",
+      "hynix SK hynix DIGITAL SHOVEL MINIPOD DDC Amphion WE BUY RETIRED GPUs AI Ecosystem AI의 완성, 피지컬 AI와 메모리 SK hynix LPDDR5X"
+    ],
+    "why_it_matters": "hynix SK hynix DIGITAL SHOVEL MINIPOD DDC Amphion WE BUY RETIRED GPUs AI Ecosystem AI의 완성, 피지컬 AI와 메모리 SK hynix LPDDR5X",
+    "category": "Company / General",
+    "_evidence": [
+      {
+        "id": "S1",
+        "text": "▲ 모델 파일과 학습 데이터, 운용 기록을 저장하는 데 사용되는 321단 QLC 낸드 SKhynix H25T4QM88G X824 522T MS9FR108ZH1 'Tech Note '로봇의 실시간 판단을 완성하다', 피지컬 AI 시대의 메모리 SK"
+      },
+      {
+        "id": "S2",
+        "text": "hynix SK hynix DIGITAL SHOVEL MINIPOD DDC Amphion WE BUY RETIRED GPUs AI Ecosystem AI의 완성, 피지컬 AI와 메모리 SK hynix LPDDR5X"
+      }
+    ],
+    "one_liner": "▲ 모델 파일과 학습 데이터, 운용 기록을 저장하는 데 사용되는 321단 QLC 낸드 SKhynix H25T4QM88G X824 522T MS9FR108ZH1 'Tech Note '로봇의 실시간 판단을 완성하다', 피지컬 AI 시대의 메모리 SK hynix SK hynix DIGITAL SHOVEL MINIPOD DDC Amphion WE BUY RETIRED GPUs AI Ecosystem AI의 완성, 피지컬 AI와 메모리 SK hynix LPDDR5X",
+    "role_analysis": {
+      "양산기술": {
+        "role": "양산기술",
+        "score": 3,
+        "reason": "데이터 기반 개선 · HBM·패키징",
+        "dimensions": [
+          "데이터 기반 개선",
+          "HBM·패키징"
+        ],
+        "matched_keywords": [
+          "데이터",
+          "ai",
+          "hbm"
+        ],
+        "lens": "공정 안정성·수율·생산성·양산 전환",
+        "what_you_get": "양산기술 실무와 중간 정도의 관련성이 있습니다. 데이터 기반 개선·HBM·패키징를 중심으로 '▲ 모델 파일과 학습 데이터, 운용 기록을 저장하는 데 사용되는 321단 QLC 낸드 SKhynix H25T4QM88G X824 522T MS...'이 공정 안정성·수율·생산성·양산 전환에 어떤 영향을 줄지 연결해서 보는 것이 핵심입니다."
+      },
+      "양산기술 P&T": {
+        "role": "양산기술 P&T",
+        "score": 3,
+        "reason": "HBM·첨단 패키징",
+        "dimensions": [
+          "HBM·첨단 패키징"
+        ],
+        "matched_keywords": [
+          "hbm"
+        ],
+        "lens": "HBM·패키징·테스트 양산·수율·공정 안정화",
+        "what_you_get": "양산기술 P&T 실무와 중간 정도의 관련성이 있습니다. HBM·첨단 패키징를 중심으로 '▲ 모델 파일과 학습 데이터, 운용 기록을 저장하는 데 사용되는 321단 QLC 낸드 SKhynix H25T4QM88G X824 522T MS...'이 HBM·패키징·테스트 양산·수율·공정 안정화에 어떤 영향을 줄지 연결해서 보는 것이 핵심입니다."
+      },
+      "양산관리": {
+        "role": "양산관리",
+        "score": 3,
+        "reason": "데이터·자동화",
+        "dimensions": [
+          "데이터·자동화"
+        ],
+        "matched_keywords": [
+          "데이터",
+          "ai"
+        ],
+        "lens": "TAT·WIP·병목·생산계획·납기",
+        "what_you_get": "양산관리 실무와 중간 정도의 관련성이 있습니다. 데이터·자동화를 중심으로 '▲ 모델 파일과 학습 데이터, 운용 기록을 저장하는 데 사용되는 321단 QLC 낸드 SKhynix H25T4QM88G X824 522T MS...'이 TAT·WIP·병목·생산계획·납기에 어떤 영향을 줄지 연결해서 보는 것이 핵심입니다."
+      },
+      "공정기술": {
+        "role": "공정기술",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "공정 조건·Process Window·결함·미세화",
+        "what_you_get": "공정기술 직접 관련성은 낮은 편입니다. 다만 '▲ 모델 파일과 학습 데이터, 운용 기록을 저장하는 데 사용되는 321단 QLC 낸드 SKhynix H25T4QM88G X824 522T MS9FR108...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "설비기술": {
+        "role": "설비기술",
+        "score": 2,
+        "reason": "자동화",
+        "dimensions": [
+          "자동화"
+        ],
+        "matched_keywords": [
+          "데이터"
+        ],
+        "lens": "장비 가동률·PM·고장 진단·설비 안정화",
+        "what_you_get": "설비기술 직접 관련성은 낮은 편입니다. 다만 '▲ 모델 파일과 학습 데이터, 운용 기록을 저장하는 데 사용되는 321단 QLC 낸드 SKhynix H25T4QM88G X824 522T MS9FR108...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "품질/신뢰성": {
+        "role": "품질/신뢰성",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "불량 원인·검사·신뢰성·품질 개선",
+        "what_you_get": "품질/신뢰성 직접 관련성은 낮은 편입니다. 다만 '▲ 모델 파일과 학습 데이터, 운용 기록을 저장하는 데 사용되는 321단 QLC 낸드 SKhynix H25T4QM88G X824 522T MS9FR108...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "제품/소자": {
+        "role": "제품/소자",
+        "score": 5,
+        "reason": "DRAM·HBM · AI 메모리",
+        "dimensions": [
+          "DRAM·HBM",
+          "AI 메모리"
+        ],
+        "matched_keywords": [
+          "hbm",
+          "lpddr",
+          "메모리",
+          "ai"
+        ],
+        "lens": "메모리 구조·성능·전력·제품 로드맵",
+        "what_you_get": "제품/소자 관점에서는 DRAM·HBM·AI 메모리가 핵심 연결점입니다. '▲ 모델 파일과 학습 데이터, 운용 기록을 저장하는 데 사용되는 321단 QLC 낸드 SKhynix H25T4QM88G X824 522T MS9FR108...'이라는 내용을 메모리 구조·성능·전력·제품 로드맵 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      },
+      "IT": {
+        "role": "IT",
+        "score": 2,
+        "reason": "데이터 연계",
+        "dimensions": [
+          "데이터 연계"
+        ],
+        "matched_keywords": [
+          "데이터"
+        ],
+        "lens": "MES·시스템 연계·인프라·보안·업무 자동화",
+        "what_you_get": "IT 직접 관련성은 낮은 편입니다. 다만 '▲ 모델 파일과 학습 데이터, 운용 기록을 저장하는 데 사용되는 321단 QLC 낸드 SKhynix H25T4QM88G X824 522T MS9FR108...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "Data/AI": {
+        "role": "Data/AI",
+        "score": 4,
+        "reason": "AI·ML · 데이터 분석 · AI Infra",
+        "dimensions": [
+          "AI·ML",
+          "데이터 분석",
+          "AI Infra"
+        ],
+        "matched_keywords": [
+          "ai",
+          "데이터",
+          "hbm"
+        ],
+        "lens": "데이터 분석·ML·예측·최적화·AI 서비스",
+        "what_you_get": "Data/AI 관점에서는 AI·ML·데이터 분석·AI Infra가 핵심 연결점입니다. '▲ 모델 파일과 학습 데이터, 운용 기록을 저장하는 데 사용되는 321단 QLC 낸드 SKhynix H25T4QM88G X824 522T MS9FR108...'이라는 내용을 데이터 분석·ML·예측·최적화·AI 서비스 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      }
+    },
+    "job_relevance": {
+      "role": "양산기술",
+      "score": 3,
+      "reason": "데이터 기반 개선 · HBM·패키징",
+      "dimensions": [
+        "데이터 기반 개선",
+        "HBM·패키징"
+      ],
+      "matched_keywords": [
+        "데이터",
+        "ai",
+        "hbm"
+      ],
+      "lens": "공정 안정성·수율·생산성·양산 전환"
+    },
+    "takeaway": "양산기술 실무와 중간 정도의 관련성이 있습니다. 데이터 기반 개선·HBM·패키징를 중심으로 '▲ 모델 파일과 학습 데이터, 운용 기록을 저장하는 데 사용되는 321단 QLC 낸드 SKhynix H25T4QM88G X824 522T MS...'이 공정 안정성·수율·생산성·양산 전환에 어떤 영향을 줄지 연결해서 보는 것이 핵심입니다.",
+    "importance": 3
+  },
+  {
     "id": "ecc2a9eb549d",
     "title": "[We Do Together] 협력사의 도전이 SK하이닉스의 경쟁력으로… 기술혁신기업과 R&D 도전보상제 이야기",
     "url": "https://news.skhynix.co.kr/we-do-together-ep1-4",
