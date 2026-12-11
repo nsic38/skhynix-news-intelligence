@@ -181,6 +181,152 @@
     "importance": 3
   },
   {
+    "id": "7eec0097618b",
+    "title": "[We Do Together] 좋은 기술이 세상에 나올 수 있도록… SK하이닉스가 협력사의 ‘자금 숨통’을 틔우는 법",
+    "url": "https://news.skhynix.co.kr/we-do-together-%ec%a2%8b%ec%9d%80-%ea%b8%b0%ec%88%a0%ec%9d%b4-%ec%84%b8%ec%83%81%ec%97%90-%eb%82%98%ec%98%ac-%ec%88%98-%ec%9e%88%eb%8f%84%eb%a1%9d-sk%ed%95%98%ec%9d%b4%eb%8b%89%ec%8a%a4",
+    "published": "2026-12-08",
+    "date_source": "page",
+    "source": "SK hynix Newsroom",
+    "tags": [
+      "MEDIA",
+      "SV",
+      "We Do Together",
+      "상생",
+      "상생협력",
+      "자금",
+      "펀드",
+      "협력사"
+    ],
+    "created_at": "2026-12-12T03:42:49+09:00",
+    "content_source": "article-image-ocr",
+    "repair_version": 13,
+    "analysis_engine": "ollama-qwen3-4b-korean-newsroom-v1",
+    "analysis_status": "complete",
+    "main_point": "SK하이닉스 자금 지원 확장 범위 SK하이닉스 자금 지원 프로그램 확장 범위 거래 · 공급망 남품대금지원펀드 개별 기업 동반성장펀드 수출공급망 강화보증 산업 생태계 반도체 정책 펀드 3종 • Ep_3 자금 지원 We Do Together 보건복지부 ssN 한국사회복지협의회 2026 지역사회공헌 인정의 날 CSR in The Community Day 2026 지역사회공헌 인정의 날 CSR in The Community Day 정제 • Ep_2 실증 · 양산 We Do Together",
+    "key_points": [
+      "SK하이닉스 자금 지원 확장 범위 SK하이닉스 자금 지원 프로그램 확장 범위 거래 · 공급망 남품대금지원펀드 개별 기업 동반성장펀드 수출공급망 강화보증 산업 생태계 반도체 정책 펀드 3종 • Ep_3 자금 지원 We Do Together 보건복지부",
+      "ssN 한국사회복지협의회 2026 지역사회공헌 인정의 날 CSR in The Community Day 2026 지역사회공헌 인정의 날 CSR in The Community Day 정제 • Ep_2 실증 · 양산 We Do Together"
+    ],
+    "why_it_matters": "ssN 한국사회복지협의회 2026 지역사회공헌 인정의 날 CSR in The Community Day 2026 지역사회공헌 인정의 날 CSR in The Community Day 정제 • Ep_2 실증 · 양산 We Do Together",
+    "category": "Supply Chain / Partnership",
+    "_evidence": [
+      {
+        "id": "S1",
+        "text": "SK하이닉스 자금 지원 확장 범위 SK하이닉스 자금 지원 프로그램 확장 범위 거래 · 공급망 남품대금지원펀드 개별 기업 동반성장펀드 수출공급망 강화보증 산업 생태계 반도체 정책 펀드 3종 • Ep_3 자금 지원 We Do Together 보건복지부"
+      },
+      {
+        "id": "S2",
+        "text": "ssN 한국사회복지협의회 2026 지역사회공헌 인정의 날 CSR in The Community Day 2026 지역사회공헌 인정의 날 CSR in The Community Day 정제 • Ep_2 실증 · 양산 We Do Together"
+      }
+    ],
+    "one_liner": "SK하이닉스 자금 지원 확장 범위 SK하이닉스 자금 지원 프로그램 확장 범위 거래 · 공급망 남품대금지원펀드 개별 기업 동반성장펀드 수출공급망 강화보증 산업 생태계 반도체 정책 펀드 3종 • Ep_3 자금 지원 We Do Together 보건복지부 ssN 한국사회복지협의회 2026 지역사회공헌 인정의 날 CSR in The Community Day 2026 지역사회공헌 인정의 날 CSR in The Community Day 정제 • Ep_2 실증 · 양산 We Do Together",
+    "role_analysis": {
+      "양산기술": {
+        "role": "양산기술",
+        "score": 3,
+        "reason": "양산 전환",
+        "dimensions": [
+          "양산 전환"
+        ],
+        "matched_keywords": [
+          "양산"
+        ],
+        "lens": "공정 안정성·수율·생산성·양산 전환",
+        "what_you_get": "양산기술 실무와 중간 정도의 관련성이 있습니다. 양산 전환를 중심으로 'SK하이닉스 자금 지원 확장 범위 SK하이닉스 자금 지원 프로그램 확장 범위 거래 · 공급망 남품대금지원펀드 개별 기업 동반성장펀드 수출공급망...'이 공정 안정성·수율·생산성·양산 전환에 어떤 영향을 줄지 연결해서 보는 것이 핵심입니다."
+      },
+      "양산기술 P&T": {
+        "role": "양산기술 P&T",
+        "score": 3,
+        "reason": "양산·생산성",
+        "dimensions": [
+          "양산·생산성"
+        ],
+        "matched_keywords": [
+          "양산"
+        ],
+        "lens": "HBM·패키징·테스트 양산·수율·공정 안정화",
+        "what_you_get": "양산기술 P&T 실무와 중간 정도의 관련성이 있습니다. 양산·생산성를 중심으로 'SK하이닉스 자금 지원 확장 범위 SK하이닉스 자금 지원 프로그램 확장 범위 거래 · 공급망 남품대금지원펀드 개별 기업 동반성장펀드 수출공급망...'이 HBM·패키징·테스트 양산·수율·공정 안정화에 어떤 영향을 줄지 연결해서 보는 것이 핵심입니다."
+      },
+      "양산관리": {
+        "role": "양산관리",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "TAT·WIP·병목·생산계획·납기",
+        "what_you_get": "양산관리 직접 관련성은 낮은 편입니다. 다만 'SK하이닉스 자금 지원 확장 범위 SK하이닉스 자금 지원 프로그램 확장 범위 거래 · 공급망 남품대금지원펀드 개별 기업 동반성장펀드 수출공급망 강화보증...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "공정기술": {
+        "role": "공정기술",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "공정 조건·Process Window·결함·미세화",
+        "what_you_get": "공정기술 직접 관련성은 낮은 편입니다. 다만 'SK하이닉스 자금 지원 확장 범위 SK하이닉스 자금 지원 프로그램 확장 범위 거래 · 공급망 남품대금지원펀드 개별 기업 동반성장펀드 수출공급망 강화보증...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "설비기술": {
+        "role": "설비기술",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "장비 가동률·PM·고장 진단·설비 안정화",
+        "what_you_get": "설비기술 직접 관련성은 낮은 편입니다. 다만 'SK하이닉스 자금 지원 확장 범위 SK하이닉스 자금 지원 프로그램 확장 범위 거래 · 공급망 남품대금지원펀드 개별 기업 동반성장펀드 수출공급망 강화보증...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "품질/신뢰성": {
+        "role": "품질/신뢰성",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "불량 원인·검사·신뢰성·품질 개선",
+        "what_you_get": "품질/신뢰성 직접 관련성은 낮은 편입니다. 다만 'SK하이닉스 자금 지원 확장 범위 SK하이닉스 자금 지원 프로그램 확장 범위 거래 · 공급망 남품대금지원펀드 개별 기업 동반성장펀드 수출공급망 강화보증...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "제품/소자": {
+        "role": "제품/소자",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "메모리 구조·성능·전력·제품 로드맵",
+        "what_you_get": "제품/소자 직접 관련성은 낮은 편입니다. 다만 'SK하이닉스 자금 지원 확장 범위 SK하이닉스 자금 지원 프로그램 확장 범위 거래 · 공급망 남품대금지원펀드 개별 기업 동반성장펀드 수출공급망 강화보증...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "IT": {
+        "role": "IT",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "MES·시스템 연계·인프라·보안·업무 자동화",
+        "what_you_get": "IT 직접 관련성은 낮은 편입니다. 다만 'SK하이닉스 자금 지원 확장 범위 SK하이닉스 자금 지원 프로그램 확장 범위 거래 · 공급망 남품대금지원펀드 개별 기업 동반성장펀드 수출공급망 강화보증...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "Data/AI": {
+        "role": "Data/AI",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "데이터 분석·ML·예측·최적화·AI 서비스",
+        "what_you_get": "Data/AI 직접 관련성은 낮은 편입니다. 다만 'SK하이닉스 자금 지원 확장 범위 SK하이닉스 자금 지원 프로그램 확장 범위 거래 · 공급망 남품대금지원펀드 개별 기업 동반성장펀드 수출공급망 강화보증...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      }
+    },
+    "job_relevance": {
+      "role": "양산기술",
+      "score": 3,
+      "reason": "양산 전환",
+      "dimensions": [
+        "양산 전환"
+      ],
+      "matched_keywords": [
+        "양산"
+      ],
+      "lens": "공정 안정성·수율·생산성·양산 전환"
+    },
+    "takeaway": "양산기술 실무와 중간 정도의 관련성이 있습니다. 양산 전환를 중심으로 'SK하이닉스 자금 지원 확장 범위 SK하이닉스 자금 지원 프로그램 확장 범위 거래 · 공급망 남품대금지원펀드 개별 기업 동반성장펀드 수출공급망...'이 공정 안정성·수율·생산성·양산 전환에 어떤 영향을 줄지 연결해서 보는 것이 핵심입니다.",
+    "importance": 3
+  },
+  {
     "id": "ecc2a9eb549d",
     "title": "[We Do Together] 협력사의 도전이 SK하이닉스의 경쟁력으로… 기술혁신기업과 R&D 도전보상제 이야기",
     "url": "https://news.skhynix.co.kr/we-do-together-ep1-4",
