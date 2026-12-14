@@ -1,5 +1,190 @@
 [
   {
+    "id": "7b1a482c3301",
+    "title": "[SAINTA] The Memory of Christmas",
+    "url": "https://news.skhynix.co.kr/sainta-the-memory-of-christmas-2",
+    "published": "2026-12-10",
+    "date_source": "page",
+    "source": "SK hynix Newsroom",
+    "tags": [
+      "YOUTUBE",
+      "AI리더십",
+      "HBM",
+      "Memory",
+      "SK하이닉스",
+      "메모리",
+      "메모리반도체",
+      "반도체",
+      "크리스마스"
+    ],
+    "created_at": "2026-12-14T21:37:18+09:00",
+    "content_source": "article-image-ocr",
+    "repair_version": 13,
+    "analysis_engine": "ollama-qwen3-4b-korean-newsroom-v1",
+    "analysis_status": "complete",
+    "main_point": "20억이 넘는 전 세계 아이들의 소원을 이루어주기 위해 올해 크리스마스에도 어김없이 루돌프와 함께 출발한 SAINTA. 🎅 하지만 과도하게 쏟아지는 소원들로 메모리에 문제가 생기고 마는데. . ! !",
+    "key_points": [
+      "20억이 넘는 전 세계 아이들의 소원을 이루어주기 위해 올해 크리스마스에도 어김없이 루돌프와 함께 출발한 SAINTA.",
+      "🎅 하지만 과도하게 쏟아지는 소원들로 메모리에 문제가 생기고 마는데. . ! !",
+      "SAINTA는 과연 모든 아이들에게 행복한 크리스마스를 선물할 수 있을까요?",
+      "Tech Note '로봇의 실시간 판단을 완성하다', 피지컬 AI 시대의 메모리 SK hynix SK hynix DIGITAL SHOVEL MINIPOD DDC Amphion WE BUY RETIRED GPUs 'Tech Note 'GPU를 수만 개 모아도 AI는 왜 기다릴까?",
+      "실리콘 포토닉스와 CPO가 구축한 '빛의 고속도로' NFRASSTRUCTURE AIINSIGHT"
+    ],
+    "why_it_matters": "Tech Note '로봇의 실시간 판단을 완성하다', 피지컬 AI 시대의 메모리 SK hynix SK hynix DIGITAL SHOVEL MINIPOD DDC Amphion WE BUY RETIRED GPUs 'Tech Note 'GPU를 수만 개 모아도 AI는 왜 기다릴까? 실리콘 포토닉스와 CPO가 구축한 '빛의 고속도로' NFRASSTRUCTURE AIINSIGHT",
+    "category": "Company / General",
+    "_evidence": [
+      {
+        "id": "S1",
+        "text": "20억이 넘는 전 세계 아이들의 소원을 이루어주기 위해 올해 크리스마스에도 어김없이 루돌프와 함께 출발한 SAINTA."
+      },
+      {
+        "id": "S2",
+        "text": "🎅 하지만 과도하게 쏟아지는 소원들로 메모리에 문제가 생기고 마는데. . ! !"
+      },
+      {
+        "id": "S3",
+        "text": "SAINTA는 과연 모든 아이들에게 행복한 크리스마스를 선물할 수 있을까요?"
+      },
+      {
+        "id": "S5",
+        "text": "Tech Note '로봇의 실시간 판단을 완성하다', 피지컬 AI 시대의 메모리 SK hynix SK hynix DIGITAL SHOVEL MINIPOD DDC Amphion WE BUY RETIRED GPUs 'Tech Note 'GPU를 수만 개 모아도 AI는 왜 기다릴까?"
+      },
+      {
+        "id": "S6",
+        "text": "실리콘 포토닉스와 CPO가 놓는 '빛의 고속도로' NFRASSTRUCTURE AIINSIGHT"
+      }
+    ],
+    "one_liner": "20억이 넘는 전 세계 아이들의 소원을 이루어주기 위해 올해 크리스마스에도 어김없이 루돌프와 함께 출발한 SAINTA. 🎅 하지만 과도하게 쏟아지는 소원들로 메모리에 문제가 생기고 마는데. . ! !",
+    "role_analysis": {
+      "양산기술": {
+        "role": "양산기술",
+        "score": 2,
+        "reason": "HBM·패키징 · 데이터 기반 개선",
+        "dimensions": [
+          "HBM·패키징",
+          "데이터 기반 개선"
+        ],
+        "matched_keywords": [
+          "hbm",
+          "ai"
+        ],
+        "lens": "공정 안정성·수율·생산성·양산 전환",
+        "what_you_get": "양산기술 직접 관련성은 낮은 편입니다. 다만 '20억이 넘는 전 세계 아이들의 소원을 이루어주기 위해 올해 크리스마스에도 어김없이 루돌프와 함께 출발한 SAINTA. 🎅 하지만 과도하게 쏟아지는 소원...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "양산기술 P&T": {
+        "role": "양산기술 P&T",
+        "score": 3,
+        "reason": "HBM·첨단 패키징",
+        "dimensions": [
+          "HBM·첨단 패키징"
+        ],
+        "matched_keywords": [
+          "hbm"
+        ],
+        "lens": "HBM·패키징·테스트 양산·수율·공정 안정화",
+        "what_you_get": "양산기술 P&T 실무와 중간 정도의 관련성이 있습니다. HBM·첨단 패키징를 중심으로 '20억이 넘는 전 세계 아이들의 소원을 이루어주기 위해 올해 크리스마스에도 어김없이 루돌프와 함께 출발한 SAINTA. 🎅 하지만 과도하게 쏟...'이 HBM·패키징·테스트 양산·수율·공정 안정화에 어떤 영향을 줄지 연결해서 보는 것이 핵심입니다."
+      },
+      "양산관리": {
+        "role": "양산관리",
+        "score": 2,
+        "reason": "데이터·자동화",
+        "dimensions": [
+          "데이터·자동화"
+        ],
+        "matched_keywords": [
+          "ai"
+        ],
+        "lens": "TAT·WIP·병목·생산계획·납기",
+        "what_you_get": "양산관리 직접 관련성은 낮은 편입니다. 다만 '20억이 넘는 전 세계 아이들의 소원을 이루어주기 위해 올해 크리스마스에도 어김없이 루돌프와 함께 출발한 SAINTA. 🎅 하지만 과도하게 쏟아지는 소원...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "공정기술": {
+        "role": "공정기술",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "공정 조건·Process Window·결함·미세화",
+        "what_you_get": "공정기술 직접 관련성은 낮은 편입니다. 다만 '20억이 넘는 전 세계 아이들의 소원을 이루어주기 위해 올해 크리스마스에도 어김없이 루돌프와 함께 출발한 SAINTA. 🎅 하지만 과도하게 쏟아지는 소원...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "설비기술": {
+        "role": "설비기술",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "장비 가동률·PM·고장 진단·설비 안정화",
+        "what_you_get": "설비기술 직접 관련성은 낮은 편입니다. 다만 '20억이 넘는 전 세계 아이들의 소원을 이루어주기 위해 올해 크리스마스에도 어김없이 루돌프와 함께 출발한 SAINTA. 🎅 하지만 과도하게 쏟아지는 소원...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "품질/신뢰성": {
+        "role": "품질/신뢰성",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "불량 원인·검사·신뢰성·품질 개선",
+        "what_you_get": "품질/신뢰성 직접 관련성은 낮은 편입니다. 다만 '20억이 넘는 전 세계 아이들의 소원을 이루어주기 위해 올해 크리스마스에도 어김없이 루돌프와 함께 출발한 SAINTA. 🎅 하지만 과도하게 쏟아지는 소원...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "제품/소자": {
+        "role": "제품/소자",
+        "score": 4,
+        "reason": "DRAM·HBM · AI 메모리",
+        "dimensions": [
+          "DRAM·HBM",
+          "AI 메모리"
+        ],
+        "matched_keywords": [
+          "hbm",
+          "메모리",
+          "ai",
+          "gpu"
+        ],
+        "lens": "메모리 구조·성능·전력·제품 로드맵",
+        "what_you_get": "제품/소자 관점에서는 DRAM·HBM·AI 메모리가 핵심 연결점입니다. '20억이 넘는 전 세계 아이들의 소원을 이루어주기 위해 올해 크리스마스에도 어김없이 루돌프와 함께 출발한 SAINTA. 🎅 하지만 과도하게 쏟아지는 소원...'이라는 내용을 메모리 구조·성능·전력·제품 로드맵 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      },
+      "IT": {
+        "role": "IT",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "MES·시스템 연계·인프라·보안·업무 자동화",
+        "what_you_get": "IT 직접 관련성은 낮은 편입니다. 다만 '20억이 넘는 전 세계 아이들의 소원을 이루어주기 위해 올해 크리스마스에도 어김없이 루돌프와 함께 출발한 SAINTA. 🎅 하지만 과도하게 쏟아지는 소원...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "Data/AI": {
+        "role": "Data/AI",
+        "score": 4,
+        "reason": "AI Infra · AI·ML",
+        "dimensions": [
+          "AI Infra",
+          "AI·ML"
+        ],
+        "matched_keywords": [
+          "gpu",
+          "hbm",
+          "ai"
+        ],
+        "lens": "데이터 분석·ML·예측·최적화·AI 서비스",
+        "what_you_get": "Data/AI 관점에서는 AI Infra·AI·ML가 핵심 연결점입니다. '20억이 넘는 전 세계 아이들의 소원을 이루어주기 위해 올해 크리스마스에도 어김없이 루돌프와 함께 출발한 SAINTA. 🎅 하지만 과도하게 쏟아지는 소원...'이라는 내용을 데이터 분석·ML·예측·최적화·AI 서비스 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      }
+    },
+    "job_relevance": {
+      "role": "양산기술",
+      "score": 2,
+      "reason": "HBM·패키징 · 데이터 기반 개선",
+      "dimensions": [
+        "HBM·패키징",
+        "데이터 기반 개선"
+      ],
+      "matched_keywords": [
+        "hbm",
+        "ai"
+      ],
+      "lens": "공정 안정성·수율·생산성·양산 전환"
+    },
+    "takeaway": "양산기술 직접 관련성은 낮은 편입니다. 다만 '20억이 넘는 전 세계 아이들의 소원을 이루어주기 위해 올해 크리스마스에도 어김없이 루돌프와 함께 출발한 SAINTA. 🎅 하지만 과도하게 쏟아지는 소원...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다.",
+    "importance": 2
+  },
+  {
     "id": "f3fe03a582ca",
     "title": "[Tech Note] ‘로봇의 실시간 판단을 완성하다‘, 피지컬 AI 시대의 메모리",
     "url": "https://news.skhynix.co.kr/tech-note-series-ep4-8",
