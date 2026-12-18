@@ -1,5 +1,595 @@
 [
   {
+    "id": "b787aaad5427",
+    "title": "SK하이닉스-기획예산처, ‘탄소제거 산업 육성’ 업무협약 체결",
+    "url": "https://news.skhynix.co.kr/carbon-removal-industry-mou-2026-2",
+    "published": "2026-12-18",
+    "date_source": "page",
+    "source": "SK hynix Newsroom",
+    "tags": [
+      "MEDIA",
+      "ESG",
+      "SV",
+      "기후테크",
+      "지속가능경영",
+      "탄소중립"
+    ],
+    "created_at": "2026-12-18T15:19:20+09:00",
+    "content_source": "article-image-ocr",
+    "repair_version": 13,
+    "analysis_engine": "ollama-qwen3-4b-korean-newsroom-v1",
+    "analysis_status": "complete",
+    "main_point": "▲ SK하이닉스가 18일 경기도 이천 본사에서 기획예산처와 탄소제거 산업 육성 업무협약(MOU)을 체결하고, 기념 사진을 촬영하고 있는 모습(왼쪽부터 차선용 SK하이닉스 개발총괄 사장, 조용범 기획예산처 차관) 탄소제거 산업 육성을 위한 기획예산처-SK하이닉스 MOU 체결 일시 2026. 12. 18. (금) 장소 SK하이닉스 SUPEX Center 기획예산처 SK 하이닉스 PRESS RELEASE SK HYNIX NEWSROOM PRESS RELEASE SK HYNIX NEWSROOM • Ep_4 인재 채용 · 육성 We Do Together • Ep_3 자금 지원 We Do Together",
+    "key_points": [
+      "▲ SK하이닉스가 18일 경기도 이천 본사에서 기획예산처와 탄소제거 산업 육성 업무협약(MOU)을 체결하고, 기념 사진을 촬영하고 있는 모습(왼쪽부터 차선용 SK하이닉스 개발총괄 사장, 조용범 기획예산처 차관) 탄소제거 산업 육성을 위한 기획예산처-SK하이닉스 MOU 체결 일시 2026. 12. 18.",
+      "(금) 장소 SK하이닉스 SUPEX Center 기획예산처 SK 하이닉스 PRESS RELEASE SK HYNIX NEWSROOM PRESS RELEASE SK HYNIX NEWSROOM • Ep_4 인재 채용 · 육성 We Do Together • Ep_3 자금 지원 We Do Together"
+    ],
+    "why_it_matters": "(금) 장소 SK하이닉스 SUPEX Center 기획예산처 SK 하이닉스 PRESS RELEASE SK HYNIX NEWSROOM PRESS RELEASE SK HYNIX NEWSROOM • Ep_4 인재 채용 · 육성 We Do Together • Ep_3 자금 지원 We Do Together",
+    "category": "Company / General",
+    "_evidence": [
+      {
+        "id": "S1",
+        "text": "▲ SK하이닉스가 18일 경기도 이천 본사에서 기획예산처와 탄소제거 산업 육성 업무협약(MOU)을 체결하고, 기념 사진을 촬영하고 있는 모습(왼쪽부터 차선용 SK하이닉스 개발총괄 사장, 조용범 기획예산처 차관) 탄소제거 산업 육성을 위한 기획예산처-SK하이닉스 MOU 체결 일시 2026. 12. 18."
+      },
+      {
+        "id": "S2",
+        "text": "(금) 장소 SK하이닉스 SUPEX Center 기획예산처 SK 하이닉스 PRESS RELEASE SK HYNIX NEWSROOM PRESS RELEASE SK HYNIX NEWSROOM • Ep_4 인재 채용 · 육성 We Do Together • Ep_3 자금 지원 We Do Together"
+      }
+    ],
+    "one_liner": "▲ SK하이닉스가 18일 경기도 이천 본사에서 기획예산처와 탄소제거 산업 육성 업무협약(MOU)을 체결하고, 기념 사진을 촬영하고 있는 모습(왼쪽부터 차선용 SK하이닉스 개발총괄 사장, 조용범 기획예산처 차관) 탄소제거 산업 육성을 위한 기획예산처-SK하이닉스 MOU 체결 일시 2026. 12. 18. (금) 장소 SK하이닉스 SUPEX Center 기획예산처 SK 하이닉스 PRESS RELEASE SK HYNIX NEWSROOM PRESS RELEASE SK HYNIX NEWSROOM • Ep_4 인재 채용 · 육성 We Do Together • Ep_3 자금 지원 We Do Together",
+    "role_analysis": {
+      "양산기술": {
+        "role": "양산기술",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "공정 안정성·수율·생산성·양산 전환",
+        "what_you_get": "양산기술 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도 이천 본사에서 기획예산처와 탄소제거 산업 육성 업무협약(MOU)을 체결하고, 기념 사진을 촬영하고 있는 모습(왼쪽부터 차...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "양산기술 P&T": {
+        "role": "양산기술 P&T",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "HBM·패키징·테스트 양산·수율·공정 안정화",
+        "what_you_get": "양산기술 P&T 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도 이천 본사에서 기획예산처와 탄소제거 산업 육성 업무협약(MOU)을 체결하고, 기념 사진을 촬영하고 있는 모습(왼쪽부터 차...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "양산관리": {
+        "role": "양산관리",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "TAT·WIP·병목·생산계획·납기",
+        "what_you_get": "양산관리 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도 이천 본사에서 기획예산처와 탄소제거 산업 육성 업무협약(MOU)을 체결하고, 기념 사진을 촬영하고 있는 모습(왼쪽부터 차...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "공정기술": {
+        "role": "공정기술",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "공정 조건·Process Window·결함·미세화",
+        "what_you_get": "공정기술 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도 이천 본사에서 기획예산처와 탄소제거 산업 육성 업무협약(MOU)을 체결하고, 기념 사진을 촬영하고 있는 모습(왼쪽부터 차...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "설비기술": {
+        "role": "설비기술",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "장비 가동률·PM·고장 진단·설비 안정화",
+        "what_you_get": "설비기술 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도 이천 본사에서 기획예산처와 탄소제거 산업 육성 업무협약(MOU)을 체결하고, 기념 사진을 촬영하고 있는 모습(왼쪽부터 차...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "품질/신뢰성": {
+        "role": "품질/신뢰성",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "불량 원인·검사·신뢰성·품질 개선",
+        "what_you_get": "품질/신뢰성 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도 이천 본사에서 기획예산처와 탄소제거 산업 육성 업무협약(MOU)을 체결하고, 기념 사진을 촬영하고 있는 모습(왼쪽부터 차...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "제품/소자": {
+        "role": "제품/소자",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "메모리 구조·성능·전력·제품 로드맵",
+        "what_you_get": "제품/소자 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도 이천 본사에서 기획예산처와 탄소제거 산업 육성 업무협약(MOU)을 체결하고, 기념 사진을 촬영하고 있는 모습(왼쪽부터 차...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "IT": {
+        "role": "IT",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "MES·시스템 연계·인프라·보안·업무 자동화",
+        "what_you_get": "IT 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도 이천 본사에서 기획예산처와 탄소제거 산업 육성 업무협약(MOU)을 체결하고, 기념 사진을 촬영하고 있는 모습(왼쪽부터 차...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "Data/AI": {
+        "role": "Data/AI",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "데이터 분석·ML·예측·최적화·AI 서비스",
+        "what_you_get": "Data/AI 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도 이천 본사에서 기획예산처와 탄소제거 산업 육성 업무협약(MOU)을 체결하고, 기념 사진을 촬영하고 있는 모습(왼쪽부터 차...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      }
+    },
+    "job_relevance": {
+      "role": "양산기술",
+      "score": 1,
+      "reason": "직접 연관 신호가 적음",
+      "dimensions": [],
+      "matched_keywords": [],
+      "lens": "공정 안정성·수율·생산성·양산 전환"
+    },
+    "takeaway": "양산기술 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도 이천 본사에서 기획예산처와 탄소제거 산업 육성 업무협약(MOU)을 체결하고, 기념 사진을 촬영하고 있는 모습(왼쪽부터 차...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다.",
+    "importance": 1
+  },
+  {
+    "id": "f74a24380196",
+    "title": "AI 서비스마다 ‘최적 메모리’가 다르다… SK하이닉스, 소자부터 AI 시스템까지 잇는 차세대 HBM ‘STCO’ 플랫폼 IEDM 2026서 공개",
+    "url": "https://news.skhynix.co.kr/hbm-stco-in-iedm-2026",
+    "published": "2026-12-17",
+    "date_source": "page",
+    "source": "SK hynix Newsroom",
+    "tags": [
+      "TECH&AI",
+      "AI 메모리",
+      "AI 인프라",
+      "AOS 3D D램",
+      "AOS 3D FeRAM",
+      "HBM",
+      "STCO"
+    ],
+    "created_at": "2026-12-18T15:13:10+09:00",
+    "content_source": "article",
+    "repair_version": 13,
+    "analysis_engine": "ollama-qwen3-4b-korean-newsroom-v1",
+    "analysis_status": "complete",
+    "main_point": "▪ SK하이닉스 주도 글로벌 산학 연구, 세계 최고 권위 반도체 학회 ‘IEDM 2026’에서 발표 ▪ 소자의 물리적 특성부터 16단 HBM 스택, LLM 서빙 시스템까지 단숨에 잇는 ‘STCO’ 통합 플랫폼 공개 ▪ 프리미엄 서비스엔 ‘AOS 3D 최정민 팀장: HBM의 대역폭 경쟁력을 지속적으로 강화하는 동시에, 새로운 메모리 소자 기술로 용량과 에너지 효율을 함께 발전시키는 것이 AI 시스템의 성능 한계를 극복하는 데 중요한 역할을 할 것이다.",
+    "key_points": [
+      "▪ SK하이닉스 주도 글로벌 산학 연구, 세계 최고 권위 반도체 학회 ‘IEDM 2026’에서 발표 ▪ 소자의 물리적 특성부터 16단 HBM 스택, LLM 서빙 시스템까지 단숨에 잇는 ‘STCO’ 통합 플랫폼 공개 ▪ 프리미엄 서비스엔 ‘AOS 3D",
+      "최정민 팀장: HBM의 대역폭 경쟁력을 지속적으로 강화하는 동시에, 새로운 메모리 소자 기술로 용량과 에너지 효율을 함께 발전시키는 것이 AI 시스템의 성능 한계를 극복하는 데 중요한 역할을 할 것이다.",
+      "최적화된 구성으로 빠른 읽기 속도와 적은 리프레시 부담이 있어 에너지당 토큰 처리량(TPJ)이 기존 시스템 대비 최대 22% 개선되었습니다.",
+      "최정민 팀장: 앞으로 AI 데이터센터에서는 모든 서비스에 같은 메모리 구성을 적용하기보다, 응답 시간과 동시 처리량, 용량, 에너지 효율을 종합적으로 고려해 메모리 시스템을 최적화하는 방향이 중요해질 것이다.",
+      "이에 게이트 길이, 채널 폭, 커패시터 길이 같은 소자 설계 변수를 입력하면 회로와 HBM을 거쳐 LLM 서비스 성능까지 곧바로 산출하는 상향식 통합 플랫폼인 STCO를 구축했다."
+    ],
+    "why_it_matters": "최정민 팀장: 앞으로 AI 데이터센터에서는 모든 서비스에 같은 메모리 구성을 적용하기보다, 응답 시간과 동시 처리량, 용량, 에너지 효율을 종합적으로 고려해 메모리 시스템을 최적화하는 방향이 중요해질 것이다. 이에 게이트 길이, 채널 폭, 커패시터 길이 같은 소자 설계 변수를 입력하면 회로와 HBM을 거쳐 LLM 서비스 성능까지 곧바로 산출하는 상향식 통합 플랫폼인 STCO를 구축했다.",
+    "category": "HBM / AI Memory",
+    "_evidence": [
+      {
+        "id": "S1",
+        "text": "▪ SK하이닉스 주도 글로벌 산학 연구, 세계 최고 권위 반도체 학회 ‘IEDM 2026’에서 발표 ▪ 소자의 물리적 특성부터 16단 HBM 스택, LLM 서빙 시스템까지 단숨에 잇는 ‘STCO’ 통합 플랫폼 공개 ▪ 프리미엄 서비스엔 ‘AOS 3D"
+      },
+      {
+        "id": "S112",
+        "text": "최정민 팀장: HBM의 대역폭 경쟁력을 지속적으로 강화하는 동시에, 새로운 메모리 소자 기술로 용량과 에너지 효율을 함께 발전시키는 것이 AI 시스템의 성능 한계를 극복하는 데 중요한 역할을 할 것이다."
+      },
+      {
+        "id": "S74",
+        "text": "최적화된 구성에서 빠른 읽기 속도와 적은 리프레시 부담 덕분에 에너지당 토큰 처리량(TPJ, Token throughput Per Joule)으로 측정한 에너지 효율이 기존 시스템 대비 최대 22% 개선됐다."
+      },
+      {
+        "id": "S106",
+        "text": "최정민 팀장: 앞으로 AI 데이터센터에서는 모든 서비스에 같은 메모리 구성을 적용하기보다, 응답 시간과 동시 처리량, 용량, 에너지 효율을 종합적으로 고려해 메모리 시스템을 최적화하는 방향이 중요해질 것이다."
+      },
+      {
+        "id": "S34",
+        "text": "이에 게이트 길이, 채널 폭, 커패시터 길이 같은 소자 설계 변수를 입력하면 회로와 HBM을 거쳐 LLM 서비스 성능까지 곧바로 산출하는 상향식 통합 플랫폼인 STCO를 구축했다."
+      }
+    ],
+    "one_liner": "▪ SK하이닉스 주도 글로벌 산학 연구, 세계 최고 권위 반도체 학회 ‘IEDM 2026’에서 발표 ▪ 소자의 물리적 특성부터 16단 HBM 스택, LLM 서빙 시스템까지 단숨에 잇는 ‘STCO’ 통합 플랫폼 공개 ▪ 프리미엄 서비스엔 ‘AOS 3D 최정민 팀장: HBM의 대역폭 경쟁력을 지속적으로 강화하는 동시에, 새로운 메모리 소자 기술로 용량과 에너지 효율을 함께 발전시키는 것이 AI 시스템의 성능 한계를 극복하는 데 중요한 역할을 할 것이다.",
+    "role_analysis": {
+      "양산기술": {
+        "role": "양산기술",
+        "score": 5,
+        "reason": "데이터 기반 개선 · HBM·패키징 · 공정 최적화",
+        "dimensions": [
+          "데이터 기반 개선",
+          "HBM·패키징",
+          "공정 최적화"
+        ],
+        "matched_keywords": [
+          "데이터",
+          "분석",
+          "ai",
+          "예측",
+          "hbm",
+          "공정"
+        ],
+        "lens": "공정 안정성·수율·생산성·양산 전환",
+        "what_you_get": "양산기술 관점에서는 데이터 기반 개선·HBM·패키징·공정 최적화가 핵심 연결점입니다. '▪ SK하이닉스 주도 글로벌 산학 연구, 세계 최고 권위 반도체 학회 ‘IEDM 2026’에서 발표 ▪ 소자의 물리적 특성부터 16단 HBM 스택, LL...'이라는 내용을 공정 안정성·수율·생산성·양산 전환 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      },
+      "양산기술 P&T": {
+        "role": "양산기술 P&T",
+        "score": 4,
+        "reason": "HBM·첨단 패키징 · 공정 최적화 · 수율·품질",
+        "dimensions": [
+          "HBM·첨단 패키징",
+          "공정 최적화",
+          "수율·품질"
+        ],
+        "matched_keywords": [
+          "hbm",
+          "공정",
+          "process",
+          "최적화",
+          "신뢰성"
+        ],
+        "lens": "HBM·패키징·테스트 양산·수율·공정 안정화",
+        "what_you_get": "양산기술 P&T 관점에서는 HBM·첨단 패키징·공정 최적화·수율·품질가 핵심 연결점입니다. '▪ SK하이닉스 주도 글로벌 산학 연구, 세계 최고 권위 반도체 학회 ‘IEDM 2026’에서 발표 ▪ 소자의 물리적 특성부터 16단 HBM 스택, LL...'이라는 내용을 HBM·패키징·테스트 양산·수율·공정 안정화 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      },
+      "양산관리": {
+        "role": "양산관리",
+        "score": 4,
+        "reason": "데이터·자동화 · 생산성 · 병목 관리",
+        "dimensions": [
+          "데이터·자동화",
+          "생산성",
+          "병목 관리"
+        ],
+        "matched_keywords": [
+          "데이터",
+          "ai",
+          "예측",
+          "최적화",
+          "효율",
+          "병목"
+        ],
+        "lens": "TAT·WIP·병목·생산계획·납기",
+        "what_you_get": "양산관리 관점에서는 데이터·자동화·생산성·병목 관리가 핵심 연결점입니다. '▪ SK하이닉스 주도 글로벌 산학 연구, 세계 최고 권위 반도체 학회 ‘IEDM 2026’에서 발표 ▪ 소자의 물리적 특성부터 16단 HBM 스택, LL...'이라는 내용을 TAT·WIP·병목·생산계획·납기 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      },
+      "공정기술": {
+        "role": "공정기술",
+        "score": 2,
+        "reason": "공정 조건 · 미세화 · 계측·분석",
+        "dimensions": [
+          "공정 조건",
+          "미세화",
+          "계측·분석"
+        ],
+        "matched_keywords": [
+          "공정",
+          "process",
+          "미세화",
+          "분석"
+        ],
+        "lens": "공정 조건·Process Window·결함·미세화",
+        "what_you_get": "공정기술 직접 관련성은 낮은 편입니다. 다만 '▪ SK하이닉스 주도 글로벌 산학 연구, 세계 최고 권위 반도체 학회 ‘IEDM 2026’에서 발표 ▪ 소자의 물리적 특성부터 16단 HBM 스택, LL...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "설비기술": {
+        "role": "설비기술",
+        "score": 2,
+        "reason": "자동화 · 센서·제어",
+        "dimensions": [
+          "자동화",
+          "센서·제어"
+        ],
+        "matched_keywords": [
+          "데이터",
+          "신호"
+        ],
+        "lens": "장비 가동률·PM·고장 진단·설비 안정화",
+        "what_you_get": "설비기술 직접 관련성은 낮은 편입니다. 다만 '▪ SK하이닉스 주도 글로벌 산학 연구, 세계 최고 권위 반도체 학회 ‘IEDM 2026’에서 발표 ▪ 소자의 물리적 특성부터 16단 HBM 스택, LL...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "품질/신뢰성": {
+        "role": "품질/신뢰성",
+        "score": 2,
+        "reason": "신뢰성 · 검사·계측 · 원인 분석",
+        "dimensions": [
+          "신뢰성",
+          "검사·계측",
+          "원인 분석"
+        ],
+        "matched_keywords": [
+          "신뢰성",
+          "측정",
+          "분석"
+        ],
+        "lens": "불량 원인·검사·신뢰성·품질 개선",
+        "what_you_get": "품질/신뢰성 직접 관련성은 낮은 편입니다. 다만 '▪ SK하이닉스 주도 글로벌 산학 연구, 세계 최고 권위 반도체 학회 ‘IEDM 2026’에서 발표 ▪ 소자의 물리적 특성부터 16단 HBM 스택, LL...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "제품/소자": {
+        "role": "제품/소자",
+        "score": 5,
+        "reason": "DRAM·HBM · 소자 구조 · 제품 로드맵",
+        "dimensions": [
+          "DRAM·HBM",
+          "소자 구조",
+          "제품 로드맵"
+        ],
+        "matched_keywords": [
+          "dram",
+          "hbm",
+          "메모리",
+          "소자",
+          "device",
+          "셀"
+        ],
+        "lens": "메모리 구조·성능·전력·제품 로드맵",
+        "what_you_get": "제품/소자 관점에서는 DRAM·HBM·소자 구조·제품 로드맵가 핵심 연결점입니다. '▪ SK하이닉스 주도 글로벌 산학 연구, 세계 최고 권위 반도체 학회 ‘IEDM 2026’에서 발표 ▪ 소자의 물리적 특성부터 16단 HBM 스택, LL...'이라는 내용을 메모리 구조·성능·전력·제품 로드맵 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      },
+      "IT": {
+        "role": "IT",
+        "score": 5,
+        "reason": "시스템·플랫폼 · 데이터 연계 · Cloud·Infra",
+        "dimensions": [
+          "시스템·플랫폼",
+          "데이터 연계",
+          "Cloud·Infra"
+        ],
+        "matched_keywords": [
+          "시스템",
+          "platform",
+          "플랫폼",
+          "서비스",
+          "데이터",
+          "통합"
+        ],
+        "lens": "MES·시스템 연계·인프라·보안·업무 자동화",
+        "what_you_get": "IT 관점에서는 시스템·플랫폼·데이터 연계·Cloud·Infra가 핵심 연결점입니다. '▪ SK하이닉스 주도 글로벌 산학 연구, 세계 최고 권위 반도체 학회 ‘IEDM 2026’에서 발표 ▪ 소자의 물리적 특성부터 16단 HBM 스택, LL...'이라는 내용을 MES·시스템 연계·인프라·보안·업무 자동화 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      },
+      "Data/AI": {
+        "role": "Data/AI",
+        "score": 5,
+        "reason": "AI Infra · AI·ML · 데이터 분석",
+        "dimensions": [
+          "AI Infra",
+          "AI·ML",
+          "데이터 분석"
+        ],
+        "matched_keywords": [
+          "gpu",
+          "hbm",
+          "ai 인프라",
+          "데이터센터",
+          "ai",
+          "인공지능"
+        ],
+        "lens": "데이터 분석·ML·예측·최적화·AI 서비스",
+        "what_you_get": "Data/AI 관점에서는 AI Infra·AI·ML·데이터 분석가 핵심 연결점입니다. '▪ SK하이닉스 주도 글로벌 산학 연구, 세계 최고 권위 반도체 학회 ‘IEDM 2026’에서 발표 ▪ 소자의 물리적 특성부터 16단 HBM 스택, LL...'이라는 내용을 데이터 분석·ML·예측·최적화·AI 서비스 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      }
+    },
+    "job_relevance": {
+      "role": "양산기술",
+      "score": 5,
+      "reason": "데이터 기반 개선 · HBM·패키징 · 공정 최적화",
+      "dimensions": [
+        "데이터 기반 개선",
+        "HBM·패키징",
+        "공정 최적화"
+      ],
+      "matched_keywords": [
+        "데이터",
+        "분석",
+        "ai",
+        "예측",
+        "hbm",
+        "공정"
+      ],
+      "lens": "공정 안정성·수율·생산성·양산 전환"
+    },
+    "takeaway": "양산기술 관점에서는 데이터 기반 개선·HBM·패키징·공정 최적화가 핵심 연결점입니다. '▪ SK하이닉스 주도 글로벌 산학 연구, 세계 최고 권위 반도체 학회 ‘IEDM 2026’에서 발표 ▪ 소자의 물리적 특성부터 16단 HBM 스택, LL...'이라는 내용을 공정 안정성·수율·생산성·양산 전환 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다.",
+    "importance": 5
+  },
+  {
+    "id": "62aa1c7d88d5",
+    "title": "“메모리 성능이 곧 AI 성능”… SK하이닉스, IEDM 2026 기조연설에서 ‘통합 AI 메모리 플랫폼’ 비전 제시",
+    "url": "https://news.skhynix.co.kr/keynote-speech-in-iedm-2026-06",
+    "published": "2026-12-17",
+    "date_source": "page",
+    "source": "SK hynix Newsroom",
+    "tags": [
+      "MEDIA",
+      "AI 반도체",
+      "DTCO",
+      "IEDM",
+      "Keynote",
+      "STCO",
+      "반도체 산업"
+    ],
+    "created_at": "2026-12-18T15:07:28+09:00",
+    "content_source": "article-image-ocr",
+    "repair_version": 13,
+    "analysis_engine": "ollama-qwen3-4b-korean-newsroom-v1",
+    "analysis_status": "complete",
+    "main_point": "IEDM 2026 기조연설에서 통합 AI 메모리 플랫폼 비전 제시 손 부사장은 고객과 시스템의 요구에 맞는 were not built for “Why does memory need its own peripheral technology? 5D SiP Mem Mem xPU 3D 적층 메모리 고객 요구사항 ↔ 메모리 설루션 System-Technology Co-Optimization NEXT-GEN HBM Accepted at IEDM 2026 SK HYNIX NEWSR SK하이닉스",
+    "key_points": [
+      "IEDM 2026 기조연설에서 통합 AI 메모리 플랫폼 비전 제시 손 부사장은 고객과 시스템의 요구에 맞는 were not built for “Why does memory need its own peripheral technology?",
+      "5D SiP Mem Mem xPU 3D 적층 메모리 고객 요구사항 ↔ 메모리 설루션 System-Technology Co-Optimization NEXT-GEN HBM Accepted at IEDM 2026 SK HYNIX NEWSR SK하이닉스",
+      "요소) 열 RF·노이즈 전력 공급망(PDN) 고객 공통 설계 Mem xPU 2.",
+      "▲ 통합 AI 메모리 플랫폼과 향후의 확장 방향 통합 AI 메모리 플랫폼과 향후 확장 방향 공통의 셀 웨이퍼 셀 웨이퍼 주변회로 웨이퍼 Custom I Custom II Custom III 향후 확장 DTCO에서 STCO로 (시스템 차원의 최적화",
+      "” '수출 1조 달러' 넘어 더 큰 도약으로"
+    ],
+    "why_it_matters": "▲ 통합 AI 메모리 플랫폼과 향후의 확장 방향 통합 AI 메모리 플랫폼과 향후 확장 방향 공통의 셀 웨이퍼 셀 웨이퍼 주변회로 웨이퍼 Custom I Custom II Custom III 향후 확장 DTCO에서 STCO로 (시스템 차원의 최적화 ” '수출 1조 달러' 넘어 더 큰 도약으로",
+    "category": "HBM / AI Memory",
+    "_evidence": [
+      {
+        "id": "S4",
+        "text": "IEDM 2026 기조연설에서 통합 AI 메모리 플랫폼 비전 제시 손 부사장은 고객과 시스템의 요구에 맞는 were not built for “Why does memory need its own peripheral technology?"
+      },
+      {
+        "id": "S3",
+        "text": "5D SiP Mem Mem xPU 3D 적층 메모리 고객 요구사항 ↔ 메모리 설루션 System-Technology Co-Optimization NEXT-GEN HBM Accepted at IEDM 2026 SK HYNIX NEWSR SK하이닉스"
+      },
+      {
+        "id": "S2",
+        "text": "요소) 열 RF·노이즈 전력 공급망(PDN) 고객 공통 설계 Mem xPU 2."
+      },
+      {
+        "id": "S1",
+        "text": "▲ 통합 AI 메모리 플랫폼과 향후의 확장 방향 통합 AI 메모리 플랫폼과 향후 확장 방향 공통의 셀 웨이퍼 셀 웨이퍼 주변회로 웨이퍼 Custom I Custom II Custom III 향후 확장 DTCO에서 STCO로 (시스템 차원의 최적화"
+      },
+      {
+        "id": "S5",
+        "text": "” '수출 1조 달러' 넘어 더 큰 도약으로"
+      }
+    ],
+    "one_liner": "IEDM 2026 기조연설에서 통합 AI 메모리 플랫폼 비전 제시 손 부사장은 고객과 시스템의 요구에 맞는 were not built for “Why does memory need its own peripheral technology? 5D SiP Mem Mem xPU 3D 적층 메모리 고객 요구사항 ↔ 메모리 설루션 System-Technology Co-Optimization NEXT-GEN HBM Accepted at IEDM 2026 SK HYNIX NEWSR SK하이닉스",
+    "role_analysis": {
+      "양산기술": {
+        "role": "양산기술",
+        "score": 4,
+        "reason": "HBM·패키징 · 데이터 기반 개선 · 공정 최적화",
+        "dimensions": [
+          "HBM·패키징",
+          "데이터 기반 개선",
+          "공정 최적화"
+        ],
+        "matched_keywords": [
+          "hbm",
+          "적층",
+          "ai",
+          "최적화"
+        ],
+        "lens": "공정 안정성·수율·생산성·양산 전환",
+        "what_you_get": "양산기술 관점에서는 HBM·패키징·데이터 기반 개선·공정 최적화가 핵심 연결점입니다. 'IEDM 2026 기조연설에서 통합 AI 메모리 플랫폼 비전 제시 손 부사장은 고객과 시스템의 요구에 맞는 were not built for “Why d...'이라는 내용을 공정 안정성·수율·생산성·양산 전환 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      },
+      "양산기술 P&T": {
+        "role": "양산기술 P&T",
+        "score": 4,
+        "reason": "HBM·첨단 패키징 · 열·구조 안정성 · 공정 최적화",
+        "dimensions": [
+          "HBM·첨단 패키징",
+          "열·구조 안정성",
+          "공정 최적화"
+        ],
+        "matched_keywords": [
+          "hbm",
+          "적층",
+          "열",
+          "최적화"
+        ],
+        "lens": "HBM·패키징·테스트 양산·수율·공정 안정화",
+        "what_you_get": "양산기술 P&T 관점에서는 HBM·첨단 패키징·열·구조 안정성·공정 최적화가 핵심 연결점입니다. 'IEDM 2026 기조연설에서 통합 AI 메모리 플랫폼 비전 제시 손 부사장은 고객과 시스템의 요구에 맞는 were not built for “Why d...'이라는 내용을 HBM·패키징·테스트 양산·수율·공정 안정화 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      },
+      "양산관리": {
+        "role": "양산관리",
+        "score": 3,
+        "reason": "데이터·자동화",
+        "dimensions": [
+          "데이터·자동화"
+        ],
+        "matched_keywords": [
+          "ai",
+          "최적화"
+        ],
+        "lens": "TAT·WIP·병목·생산계획·납기",
+        "what_you_get": "양산관리 실무와 중간 정도의 관련성이 있습니다. 데이터·자동화를 중심으로 'IEDM 2026 기조연설에서 통합 AI 메모리 플랫폼 비전 제시 손 부사장은 고객과 시스템의 요구에 맞는 were not built for...'이 TAT·WIP·병목·생산계획·납기에 어떤 영향을 줄지 연결해서 보는 것이 핵심입니다."
+      },
+      "공정기술": {
+        "role": "공정기술",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "공정 조건·Process Window·결함·미세화",
+        "what_you_get": "공정기술 직접 관련성은 낮은 편입니다. 다만 'IEDM 2026 기조연설에서 통합 AI 메모리 플랫폼 비전 제시 손 부사장은 고객과 시스템의 요구에 맞는 were not built for “Why d...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "설비기술": {
+        "role": "설비기술",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "장비 가동률·PM·고장 진단·설비 안정화",
+        "what_you_get": "설비기술 직접 관련성은 낮은 편입니다. 다만 'IEDM 2026 기조연설에서 통합 AI 메모리 플랫폼 비전 제시 손 부사장은 고객과 시스템의 요구에 맞는 were not built for “Why d...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "품질/신뢰성": {
+        "role": "품질/신뢰성",
+        "score": 2,
+        "reason": "고객 품질",
+        "dimensions": [
+          "고객 품질"
+        ],
+        "matched_keywords": [
+          "고객"
+        ],
+        "lens": "불량 원인·검사·신뢰성·품질 개선",
+        "what_you_get": "품질/신뢰성 직접 관련성은 낮은 편입니다. 다만 'IEDM 2026 기조연설에서 통합 AI 메모리 플랫폼 비전 제시 손 부사장은 고객과 시스템의 요구에 맞는 were not built for “Why d...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "제품/소자": {
+        "role": "제품/소자",
+        "score": 5,
+        "reason": "DRAM·HBM · 소자 구조 · 성능·전력",
+        "dimensions": [
+          "DRAM·HBM",
+          "소자 구조",
+          "성능·전력"
+        ],
+        "matched_keywords": [
+          "hbm",
+          "메모리",
+          "셀",
+          "3d",
+          "성능",
+          "전력"
+        ],
+        "lens": "메모리 구조·성능·전력·제품 로드맵",
+        "what_you_get": "제품/소자 관점에서는 DRAM·HBM·소자 구조·성능·전력가 핵심 연결점입니다. 'IEDM 2026 기조연설에서 통합 AI 메모리 플랫폼 비전 제시 손 부사장은 고객과 시스템의 요구에 맞는 were not built for “Why d...'이라는 내용을 메모리 구조·성능·전력·제품 로드맵 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      },
+      "IT": {
+        "role": "IT",
+        "score": 5,
+        "reason": "시스템·플랫폼 · 데이터 연계",
+        "dimensions": [
+          "시스템·플랫폼",
+          "데이터 연계"
+        ],
+        "matched_keywords": [
+          "시스템",
+          "플랫폼",
+          "통합"
+        ],
+        "lens": "MES·시스템 연계·인프라·보안·업무 자동화",
+        "what_you_get": "IT 관점에서는 시스템·플랫폼·데이터 연계가 핵심 연결점입니다. 'IEDM 2026 기조연설에서 통합 AI 메모리 플랫폼 비전 제시 손 부사장은 고객과 시스템의 요구에 맞는 were not built for “Why d...'이라는 내용을 MES·시스템 연계·인프라·보안·업무 자동화 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      },
+      "Data/AI": {
+        "role": "Data/AI",
+        "score": 5,
+        "reason": "AI·ML · 최적화 · AI Infra",
+        "dimensions": [
+          "AI·ML",
+          "최적화",
+          "AI Infra"
+        ],
+        "matched_keywords": [
+          "ai",
+          "최적화",
+          "optimization",
+          "hbm"
+        ],
+        "lens": "데이터 분석·ML·예측·최적화·AI 서비스",
+        "what_you_get": "Data/AI 관점에서는 AI·ML·최적화·AI Infra가 핵심 연결점입니다. 'IEDM 2026 기조연설에서 통합 AI 메모리 플랫폼 비전 제시 손 부사장은 고객과 시스템의 요구에 맞는 were not built for “Why d...'이라는 내용을 데이터 분석·ML·예측·최적화·AI 서비스 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      }
+    },
+    "job_relevance": {
+      "role": "양산기술",
+      "score": 4,
+      "reason": "HBM·패키징 · 데이터 기반 개선 · 공정 최적화",
+      "dimensions": [
+        "HBM·패키징",
+        "데이터 기반 개선",
+        "공정 최적화"
+      ],
+      "matched_keywords": [
+        "hbm",
+        "적층",
+        "ai",
+        "최적화"
+      ],
+      "lens": "공정 안정성·수율·생산성·양산 전환"
+    },
+    "takeaway": "양산기술 관점에서는 HBM·패키징·데이터 기반 개선·공정 최적화가 핵심 연결점입니다. 'IEDM 2026 기조연설에서 통합 AI 메모리 플랫폼 비전 제시 손 부사장은 고객과 시스템의 요구에 맞는 were not built for “Why d...'이라는 내용을 공정 안정성·수율·생산성·양산 전환 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다.",
+    "importance": 4
+  },
+  {
     "id": "7b1a482c3301",
     "title": "[SAINTA] The Memory of Christmas",
     "url": "https://news.skhynix.co.kr/sainta-the-memory-of-christmas-2",
