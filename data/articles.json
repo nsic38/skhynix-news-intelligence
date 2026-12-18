@@ -1,5 +1,141 @@
 [
   {
+    "id": "27c6ddad27b7",
+    "title": "SK하이닉스, 정부 · 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약 체결",
+    "url": "https://news.skhynix.co.kr/yongin-cluster-additional-agreement-2026-2",
+    "published": "2026-12-18",
+    "date_source": "page",
+    "source": "SK hynix Newsroom",
+    "tags": [
+      "MEDIA",
+      "ESG",
+      "SV",
+      "상생협력",
+      "용인반도체클러스터"
+    ],
+    "created_at": "2026-12-19T03:49:37+09:00",
+    "content_source": "article-image-ocr",
+    "repair_version": 13,
+    "analysis_engine": "ollama-qwen3-4b-korean-newsroom-v1",
+    "analysis_status": "complete",
+    "main_point": "▲ SK하이닉스가 18일 경기도청 북부청사에서 기후부, 경기도, 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약(MOU)을 체결했다. 앞줄 왼쪽 두번째부터 김보라 안성시장, 김성환 기후에너지환경부 장관, 추미애 경기도지사, 곽노정 SK하이닉스 대표이사, 남호성 한국농어촌공사 경기지역본부 안성지사장이 협약서를 들고 기념촬영을 하고 있다.",
+    "key_points": [
+      "▲ SK하이닉스가 18일 경기도청 북부청사에서 기후부, 경기도, 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약(MOU)을 체결했다.",
+      "앞줄 왼쪽 두번째부터 김보라 안성시장, 김성환 기후에너지환경부 장관, 추미애 경기도지사, 곽노정 SK하이닉스 대표이사, 남호성 한국농어촌공사 경기지역본부 안성지사장이 협약서를 들고 기념촬영을 하고 있다.",
+      "용인 반도체클러스터 일반산업단지 상생협력 강화를 위한 공동 협약식 PRESS RELEASE SK HYNIX NEWSROOM PRESS RELEASE SK HYNIX NEWSROOM • Ep_4 인재 채용 · 육성 We Do Together • Ep_3 자금 지원 We Do Together"
+    ],
+    "why_it_matters": "용인 반도체클러스터 일반산업단지 상생협력 강화를 위한 공동 협약식 PRESS RELEASE SK HYNIX NEWSROOM PRESS RELEASE SK HYNIX NEWSROOM • Ep_4 인재 채용 · 육성 We Do Together • Ep_3 자금 지원 We Do Together",
+    "category": "Supply Chain / Partnership",
+    "_evidence": [
+      {
+        "id": "S1",
+        "text": "▲ SK하이닉스가 18일 경기도청 북부청사에서 기후부, 경기도, 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약(MOU)을 체결했다."
+      },
+      {
+        "id": "S2",
+        "text": "앞줄 왼쪽 두번째부터 김보라 안성시장, 김성환 기후에너지환경부 장관, 추미애 경기도지사, 곽노정 SK하이닉스 대표이사, 남호성 한국농어촌공사 경기지역본부 안성지사장이 협약서를 들고 기념촬영을 하고 있다."
+      },
+      {
+        "id": "S3",
+        "text": "용인 반도체클러스터 일반산업단지 상생협력 강화를 위한 공동 협약식 PRESS RELEASE SK HYNIX NEWSROOM PRESS RELEASE SK HYNIX NEWSROOM • Ep_4 인재 채용 · 육성 We Do Together • Ep_3 자금 지원 We Do Together"
+      }
+    ],
+    "one_liner": "▲ SK하이닉스가 18일 경기도청 북부청사에서 기후부, 경기도, 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약(MOU)을 체결했다. 앞줄 왼쪽 두번째부터 김보라 안성시장, 김성환 기후에너지환경부 장관, 추미애 경기도지사, 곽노정 SK하이닉스 대표이사, 남호성 한국농어촌공사 경기지역본부 안성지사장이 협약서를 들고 기념촬영을 하고 있다.",
+    "role_analysis": {
+      "양산기술": {
+        "role": "양산기술",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "공정 안정성·수율·생산성·양산 전환",
+        "what_you_get": "양산기술 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도청 북부청사에서 기후부, 경기도, 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약(MOU)을 체결했다. 앞줄 왼쪽 두...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "양산기술 P&T": {
+        "role": "양산기술 P&T",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "HBM·패키징·테스트 양산·수율·공정 안정화",
+        "what_you_get": "양산기술 P&T 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도청 북부청사에서 기후부, 경기도, 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약(MOU)을 체결했다. 앞줄 왼쪽 두...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "양산관리": {
+        "role": "양산관리",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "TAT·WIP·병목·생산계획·납기",
+        "what_you_get": "양산관리 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도청 북부청사에서 기후부, 경기도, 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약(MOU)을 체결했다. 앞줄 왼쪽 두...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "공정기술": {
+        "role": "공정기술",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "공정 조건·Process Window·결함·미세화",
+        "what_you_get": "공정기술 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도청 북부청사에서 기후부, 경기도, 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약(MOU)을 체결했다. 앞줄 왼쪽 두...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "설비기술": {
+        "role": "설비기술",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "장비 가동률·PM·고장 진단·설비 안정화",
+        "what_you_get": "설비기술 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도청 북부청사에서 기후부, 경기도, 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약(MOU)을 체결했다. 앞줄 왼쪽 두...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "품질/신뢰성": {
+        "role": "품질/신뢰성",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "불량 원인·검사·신뢰성·품질 개선",
+        "what_you_get": "품질/신뢰성 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도청 북부청사에서 기후부, 경기도, 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약(MOU)을 체결했다. 앞줄 왼쪽 두...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "제품/소자": {
+        "role": "제품/소자",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "메모리 구조·성능·전력·제품 로드맵",
+        "what_you_get": "제품/소자 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도청 북부청사에서 기후부, 경기도, 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약(MOU)을 체결했다. 앞줄 왼쪽 두...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "IT": {
+        "role": "IT",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "MES·시스템 연계·인프라·보안·업무 자동화",
+        "what_you_get": "IT 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도청 북부청사에서 기후부, 경기도, 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약(MOU)을 체결했다. 앞줄 왼쪽 두...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "Data/AI": {
+        "role": "Data/AI",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "데이터 분석·ML·예측·최적화·AI 서비스",
+        "what_you_get": "Data/AI 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도청 북부청사에서 기후부, 경기도, 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약(MOU)을 체결했다. 앞줄 왼쪽 두...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      }
+    },
+    "job_relevance": {
+      "role": "양산기술",
+      "score": 1,
+      "reason": "직접 연관 신호가 적음",
+      "dimensions": [],
+      "matched_keywords": [],
+      "lens": "공정 안정성·수율·생산성·양산 전환"
+    },
+    "takeaway": "양산기술 직접 관련성은 낮은 편입니다. 다만 '▲ SK하이닉스가 18일 경기도청 북부청사에서 기후부, 경기도, 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약(MOU)을 체결했다. 앞줄 왼쪽 두...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다.",
+    "importance": 1
+  },
+  {
     "id": "b787aaad5427",
     "title": "SK하이닉스-기획예산처, ‘탄소제거 산업 육성’ 업무협약 체결",
     "url": "https://news.skhynix.co.kr/carbon-removal-industry-mou-2026-2",
