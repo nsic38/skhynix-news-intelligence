@@ -1,5 +1,185 @@
 [
   {
+    "id": "51ca792d4463",
+    "title": "SK하이닉스, ‘HBM4E’ 개발 완료하고 양산 개시",
+    "url": "https://news.skhynix.co.kr/mass-production-hbm4e-2",
+    "published": "2026-12-27",
+    "date_source": "page",
+    "source": "SK hynix Newsroom",
+    "tags": [
+      "MEDIA",
+      "AI",
+      "HBM",
+      "HBM4E",
+      "MR-MUF"
+    ],
+    "created_at": "2026-12-30T19:38:15+09:00",
+    "content_source": "article-image-ocr",
+    "repair_version": 13,
+    "analysis_engine": "ollama-qwen3-4b-korean-newsroom-v1",
+    "analysis_status": "complete",
+    "main_point": "SK hynix HBM4E SK hynix HBM4E System-Technology Co-Optimization NEXT-GEN HBM Accepted at IEDM 2026 Tech Note '로봇의 실시간 판단을 완성하다', 피지컬 AI 시대의 메모리 SK hynix SK hynix DIGITAL SHOVEL MINIPOD DDC Amphion WE BUY RETIRED GPUs",
+    "key_points": [
+      "SK hynix HBM4E SK hynix HBM4E System-Technology Co-Optimization NEXT-GEN HBM Accepted at IEDM 2026 Tech Note '로봇의 실시간 판단을 완성하다', 피지컬 AI 시대의",
+      "메모리 SK hynix SK hynix DIGITAL SHOVEL MINIPOD DDC Amphion WE BUY RETIRED GPUs"
+    ],
+    "why_it_matters": "메모리 SK hynix SK hynix DIGITAL SHOVEL MINIPOD DDC Amphion WE BUY RETIRED GPUs",
+    "category": "HBM / AI Memory",
+    "_evidence": [
+      {
+        "id": "S1",
+        "text": "SK hynix HBM4E SK hynix HBM4E System-Technology Co-Optimization NEXT-GEN HBM Accepted at IEDM 2026 Tech Note '로봇의 실시간 판단을 완성하다', 피지컬 AI 시대의"
+      },
+      {
+        "id": "S2",
+        "text": "메모리 SK hynix SK hynix DIGITAL SHOVEL MINIPOD DDC Amphion WE BUY RETIRED GPUs"
+      }
+    ],
+    "one_liner": "SK hynix HBM4E SK hynix HBM4E System-Technology Co-Optimization NEXT-GEN HBM Accepted at IEDM 2026 Tech Note '로봇의 실시간 판단을 완성하다', 피지컬 AI 시대의 메모리 SK hynix SK hynix DIGITAL SHOVEL MINIPOD DDC Amphion WE BUY RETIRED GPUs",
+    "role_analysis": {
+      "양산기술": {
+        "role": "양산기술",
+        "score": 4,
+        "reason": "HBM·패키징 · 양산 전환 · 데이터 기반 개선",
+        "dimensions": [
+          "HBM·패키징",
+          "양산 전환",
+          "데이터 기반 개선"
+        ],
+        "matched_keywords": [
+          "hbm",
+          "mr-muf",
+          "양산",
+          "ai"
+        ],
+        "lens": "공정 안정성·수율·생산성·양산 전환",
+        "what_you_get": "양산기술 관점에서는 HBM·패키징·양산 전환·데이터 기반 개선가 핵심 연결점입니다. 'SK hynix HBM4E SK hynix HBM4E System-Technology Co-Optimization NEXT-GEN HBM Accepted...'이라는 내용을 공정 안정성·수율·생산성·양산 전환 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      },
+      "양산기술 P&T": {
+        "role": "양산기술 P&T",
+        "score": 5,
+        "reason": "HBM·첨단 패키징 · 양산·생산성 · P&T 핵심 공정",
+        "dimensions": [
+          "HBM·첨단 패키징",
+          "양산·생산성",
+          "P&T 핵심 공정"
+        ],
+        "matched_keywords": [
+          "hbm",
+          "양산",
+          "mr-muf"
+        ],
+        "lens": "HBM·패키징·테스트 양산·수율·공정 안정화",
+        "what_you_get": "양산기술 P&T 관점에서는 HBM·첨단 패키징·양산·생산성·P&T 핵심 공정가 핵심 연결점입니다. 'SK hynix HBM4E SK hynix HBM4E System-Technology Co-Optimization NEXT-GEN HBM Accepted...'이라는 내용을 HBM·패키징·테스트 양산·수율·공정 안정화 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      },
+      "양산관리": {
+        "role": "양산관리",
+        "score": 2,
+        "reason": "데이터·자동화",
+        "dimensions": [
+          "데이터·자동화"
+        ],
+        "matched_keywords": [
+          "ai"
+        ],
+        "lens": "TAT·WIP·병목·생산계획·납기",
+        "what_you_get": "양산관리 직접 관련성은 낮은 편입니다. 다만 'SK hynix HBM4E SK hynix HBM4E System-Technology Co-Optimization NEXT-GEN HBM Accepted...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "공정기술": {
+        "role": "공정기술",
+        "score": 2,
+        "reason": "패키징 공정",
+        "dimensions": [
+          "패키징 공정"
+        ],
+        "matched_keywords": [
+          "mr-muf"
+        ],
+        "lens": "공정 조건·Process Window·결함·미세화",
+        "what_you_get": "공정기술 직접 관련성은 낮은 편입니다. 다만 'SK hynix HBM4E SK hynix HBM4E System-Technology Co-Optimization NEXT-GEN HBM Accepted...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "설비기술": {
+        "role": "설비기술",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "장비 가동률·PM·고장 진단·설비 안정화",
+        "what_you_get": "설비기술 직접 관련성은 낮은 편입니다. 다만 'SK hynix HBM4E SK hynix HBM4E System-Technology Co-Optimization NEXT-GEN HBM Accepted...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "품질/신뢰성": {
+        "role": "품질/신뢰성",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "불량 원인·검사·신뢰성·품질 개선",
+        "what_you_get": "품질/신뢰성 직접 관련성은 낮은 편입니다. 다만 'SK hynix HBM4E SK hynix HBM4E System-Technology Co-Optimization NEXT-GEN HBM Accepted...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "제품/소자": {
+        "role": "제품/소자",
+        "score": 4,
+        "reason": "DRAM·HBM · AI 메모리",
+        "dimensions": [
+          "DRAM·HBM",
+          "AI 메모리"
+        ],
+        "matched_keywords": [
+          "hbm",
+          "메모리",
+          "ai"
+        ],
+        "lens": "메모리 구조·성능·전력·제품 로드맵",
+        "what_you_get": "제품/소자 관점에서는 DRAM·HBM·AI 메모리가 핵심 연결점입니다. 'SK hynix HBM4E SK hynix HBM4E System-Technology Co-Optimization NEXT-GEN HBM Accepted...'이라는 내용을 메모리 구조·성능·전력·제품 로드맵 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      },
+      "IT": {
+        "role": "IT",
+        "score": 1,
+        "reason": "직접 연관 신호가 적음",
+        "dimensions": [],
+        "matched_keywords": [],
+        "lens": "MES·시스템 연계·인프라·보안·업무 자동화",
+        "what_you_get": "IT 직접 관련성은 낮은 편입니다. 다만 'SK hynix HBM4E SK hynix HBM4E System-Technology Co-Optimization NEXT-GEN HBM Accepted...'을 회사와 산업의 배경지식으로 이해해두면 좋습니다."
+      },
+      "Data/AI": {
+        "role": "Data/AI",
+        "score": 4,
+        "reason": "AI·ML · 최적화 · AI Infra",
+        "dimensions": [
+          "AI·ML",
+          "최적화",
+          "AI Infra"
+        ],
+        "matched_keywords": [
+          "ai",
+          "optimization",
+          "hbm"
+        ],
+        "lens": "데이터 분석·ML·예측·최적화·AI 서비스",
+        "what_you_get": "Data/AI 관점에서는 AI·ML·최적화·AI Infra가 핵심 연결점입니다. 'SK hynix HBM4E SK hynix HBM4E System-Technology Co-Optimization NEXT-GEN HBM Accepted...'이라는 내용을 데이터 분석·ML·예측·최적화·AI 서비스 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다."
+      }
+    },
+    "job_relevance": {
+      "role": "양산기술",
+      "score": 4,
+      "reason": "HBM·패키징 · 양산 전환 · 데이터 기반 개선",
+      "dimensions": [
+        "HBM·패키징",
+        "양산 전환",
+        "데이터 기반 개선"
+      ],
+      "matched_keywords": [
+        "hbm",
+        "mr-muf",
+        "양산",
+        "ai"
+      ],
+      "lens": "공정 안정성·수율·생산성·양산 전환"
+    },
+    "takeaway": "양산기술 관점에서는 HBM·패키징·양산 전환·데이터 기반 개선가 핵심 연결점입니다. 'SK hynix HBM4E SK hynix HBM4E System-Technology Co-Optimization NEXT-GEN HBM Accepted...'이라는 내용을 공정 안정성·수율·생산성·양산 전환 관점으로 연결하면 직무 이해와 면접 답변의 근거로 활용할 수 있습니다.",
+    "importance": 4
+  },
+  {
     "id": "27c6ddad27b7",
     "title": "SK하이닉스, 정부 · 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약 체결",
     "url": "https://news.skhynix.co.kr/yongin-cluster-additional-agreement-2026-2",
